@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a contact page of Peace Lake rafting company which provides contact information and allows visitors to submit questions.">
+    <meta name="author" content="Confidence Muoghalu">
+    <title>Contact Us | Peace Lake Rafting Company</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <div class="grid">
+            <img src="images/raftinglogo.webp" alt="Rafting Company Logo">
+
+            <nav>
+                <ul class="flex">
+                    <li class="size"><a href="index.html">Home</a></li>
+                    <li class="size"><a href="about.html">About Us</a></li>
+                    <li class="size"><a href="trips.html">Trips</a></li>
+                    <li class="size"><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="contact-page">
+        <!-- <h1>Contact Us</h1> -->
+
+        <!-- Company Contact Information -->
+        <section class="company-info">
+            <h1>Peace Lake Rafting Company</h1>
+            <p>123 Main River Street</p>
+            <p>Windsor, Manchester</p>
+            <p>+234 808 9112 345</p>
+            <p>contact@peacelakerafting.com</p>
+        </section>
+
+        <!-- Map and Contact Form -->
+        <section class="contact-section">
+
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24690.92776637559!2d-77.74242828527835!3d39.3252931560753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b61d5e82318d71%3A0x71d624bd5cae1e8!2sMaryland%20Heights!5e0!3m2!1sen!2sng!4v1795815122306!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe> </iframe>
+            </div>
+
+            <form class="contact-form">
+
+                <div class="form-item">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-item">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <fieldset>
+                    <legend>Message Purpose</legend>
+
+                    <div>
+                        <input type="radio" id="general" name="purpose" value="General Inquiry" required>
+                        <label for="general">General Inquiry</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="reservation" name="purpose" value="Reservation Question">
+                        <label for="reservation">Reservation Question</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="suggestion" name="purpose" value="Website Suggestion">
+                        <label for="suggestion">Website Suggestion</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-item">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+                </div>
+
+                <div class="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+
+            </form>
+
+        </section>
+
+        <!-- Employee Profiles -->
+        <section class="employee-section">
+            <h2>We Are Here to Serve You</h2>
+
+            <div class="employee-profiles">
+
+                <figure>
+                    <img src="images/rafter-employee-a.webp" alt="Profile of the company manager">
+                    <figcaption>Company Manager</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/rafter-employee-b.webp" alt="Profile of the reservations officer">
+                    <figcaption>Reservations Officer</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/rafter-employee-c.webp" alt="Profile of the customer service representative">
+                    <figcaption>Customer Service Representative</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer-flex">
+        <p>&copy; 2026 || Peace Lake Rafting Company || Confidence Muoghalu</p>
+
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook-square.svg" alt="Facebook" width="50">
+            </a>
+
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="Linkedin" width="50">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram" width="50">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
