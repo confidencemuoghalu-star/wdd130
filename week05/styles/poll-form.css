@@ -59,12 +59,11 @@ textarea {
 button {
     background-color: navy;
     color: whitesmoke;
-    margin: 1rem;
+    margin: 0 auto;
     border-radius: .5rem;
     padding: .75rem;
     border: none;
     cursor: pointer;
-    max-width: 100%;
     font-size: 1.2rem;
 }
 
