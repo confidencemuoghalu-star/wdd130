@@ -283,3 +283,192 @@ a {
 .employee-profiles figcaption {
     font-size: .9rem;
 }
+
+/* =================================
+   HOME PAGE STYLING
+================================= */
+
+/* Newsletter Section */
+.home-newsletter {
+    background-color: var(--accent2-color);
+    text-align: center;
+    padding: 20px;
+}
+
+.home-newsletter h2 {
+    background-color: transparent;
+    margin-bottom: 10px;
+}
+
+.home-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.homeform-item {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5px;
+}
+
+.homeform-item input {
+    padding: 8px;
+    font-family: var(--body-font);
+}
+
+.home-newsletter-check {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.home-form button {
+    padding: 8px 15px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Homepage Call to Action */
+.home-cta {
+    text-align: center;
+    background-color: var(--accent1-color);
+    color: white;
+    padding: 20px;
+}
+
+.home-cta h2 {
+    background-color: transparent;
+    color: var(--secondary-color);
+}
+
+.home-cta a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Homepage Introduction */
+.home-content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.home-content-item {
+    background-color: var(--secondary-color);
+    text-align: center;
+    padding: 15px;
+}
+
+.home-content-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.home-content-item h3 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    margin: 10px;
+}
+
+/* Homepage Adventure Gallery */
+.home-adventures .adventure-grid {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+/* =================================
+   TRIPS PAGE STYLING
+================================= */
+
+/* Trips Page Main Heading */
+.trips-page h1 {
+    position: static;
+    width: auto;
+    padding: 15px;
+    opacity: 1;
+    background-color: var(--accent1-color);
+    color: var(--secondary-color);
+}
+
+/* Trips Call to Action */
+.trips-cta {
+    text-align: center;
+    background-color: var(--accent2-color);
+    padding: 20px;
+}
+
+.trips-cta a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Trip Descriptions */
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.trip-item {
+    background-color: var(--secondary-color);
+    padding: 10px;
+    text-align: center;
+}
+
+.trip-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.trip-item h3 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    margin: 10px;
+}
+
+.trip-item p {
+    text-align: left;
+    margin: 8px;
+    padding: 5px;
+}
+
+/* Trips Table */
+.trip-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid var(--accent1-color);
+    padding: 10px;
+}
+
+.trip-table th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.trip-table tr:nth-child(even) {
+    background-color: var(--accent2-color);
+}
+
+.trip-table tr:nth-child(odd) {
+    background-color: white;
+}
